@@ -1,0 +1,12 @@
+Welcome to the SimSilsilah wiki!
+
+simsilsilah.txt
+- database structure
+
+> python GenLive.py
+time machine
+
+> python GenHuman.py {session} {function}
+human generator
+session = your name alphanumeric only
+function = 1 ~ 5 ... see GenHuman.py
